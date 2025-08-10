@@ -9,13 +9,13 @@ Welcome to the GenAI Learning Log wiki!
 「GenAI Learning Log」は、AI開発のプロセス全体を記録・可視化することで、あなたの知見を体系的に整理し、生成AIをパートナーとするためのサポートをします。
 
 # 基本機能
-* セットアップ
+* [セットアップ](https://github.com/kolinz/GenAI-Learning-Log/blob/main/README.md)（開発環境・本番環境）
 * 学習メモ
 * ToDo管理
 * AIエージェント構成
 * RAG評価ログ
 
 # ユーザー管理
-* ユーザー
 * グループ
+* ユーザーの登録 （CSVによるユーザーの一括登録および編集）
 * パスワードリセット
