@@ -26,3 +26,8 @@ Welcome to the GenAI Learning Log wiki!
 * グループ
 * ユーザーの登録 （CSVによるユーザーの一括登録および編集）
 * パスワードリセット
+
+# 開発者向け
+* [新しい機能を追加する方法](https://github.com/kolinz/GenAI-Learning-Log/wiki/%E6%96%B0%E3%81%97%E3%81%84%E6%A9%9F%E8%83%BD%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+
+
